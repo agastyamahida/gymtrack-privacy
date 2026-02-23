@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GymTrack - Privacy Policy</title>
+    <title>GymTrack - Workout Tracker & Gym Planner</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -11,58 +11,186 @@
             background: #141416;
             color: #e0e0e0;
             line-height: 1.7;
-            padding: 24px;
+        }
+        .hero {
+            text-align: center;
+            padding: 64px 24px 48px;
             max-width: 720px;
             margin: 0 auto;
         }
-        h1 { color: #D4AF37; font-size: 28px; margin-bottom: 8px; }
-        h2 { color: #D4AF37; font-size: 20px; margin-top: 32px; margin-bottom: 12px; }
-        p, li { margin-bottom: 12px; color: #b0b0b0; }
-        ul { padding-left: 20px; }
-        .date { color: #888; font-size: 14px; margin-bottom: 32px; }
-        a { color: #D4AF37; }
+        .hero h1 {
+            color: #D4AF37;
+            font-size: 42px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+        .hero .tagline {
+            color: #9898A0;
+            font-size: 18px;
+            margin-bottom: 32px;
+        }
+        .app-store-badge {
+            display: inline-block;
+            margin-bottom: 16px;
+        }
+        .app-store-badge img {
+            height: 54px;
+        }
+        .content {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px 64px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 48px;
+        }
+        @media (max-width: 500px) {
+            .features { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 32px; }
+        }
+        .feature {
+            background: #1E1E22;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .feature .icon {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+        .feature h3 {
+            color: #ffffff;
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+        .feature p {
+            color: #9898A0;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        h2 {
+            color: #D4AF37;
+            font-size: 22px;
+            margin-bottom: 16px;
+        }
+        .section {
+            margin-bottom: 48px;
+        }
+        .section p, .section li {
+            color: #b0b0b0;
+            margin-bottom: 10px;
+        }
+        .section ul {
+            padding-left: 20px;
+        }
+        .support-card {
+            background: #1E1E22;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 16px;
+        }
+        .support-card h3 {
+            color: #ffffff;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        .support-card p {
+            color: #9898A0;
+            font-size: 14px;
+        }
+        a { color: #D4AF37; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .footer {
+            text-align: center;
+            padding: 32px 24px;
+            border-top: 1px solid #28282E;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .footer p {
+            color: #5C5C64;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+        .footer a {
+            color: #9898A0;
+            margin: 0 12px;
+            font-size: 13px;
+        }
     </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p class="date">Last updated: February 22, 2026</p>
+    <div class="hero">
+        <h1>GymTrack</h1>
+        <p class="tagline">Track every rep. See real progress. No subscriptions.</p>
+        <!-- Replace # with your App Store link once live -->
+        <!--
+        <a class="app-store-badge" href="#">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+        </a>
+        -->
+    </div>
 
-    <p>GymTrack ("the App") is developed by an independent developer. Your privacy is important to us. This policy explains what data the App collects and how it is used.</p>
+    <div class="content">
+        <div class="features">
+            <div class="feature">
+                <div class="icon">&#127947;</div>
+                <h3>Workout Tracking</h3>
+                <p>Log weight, reps, and RPE. Superset support, auto-fill from last session, and rest timer with Live Activity.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#128203;</div>
+                <h3>Workout Plans</h3>
+                <p>Create reusable templates. Pin favorites for one-tap start. Save any workout as a new plan.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#128200;</div>
+                <h3>Progress Tracking</h3>
+                <p>Automatic PR detection. Push/Pull/Legs volume rings. Weight and volume trend charts.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#127942;</div>
+                <h3>Achievements</h3>
+                <p>16 badges across PRs, streaks, consistency, and milestones. Stay motivated with weekly goals.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#128170;</div>
+                <h3>130+ Exercises</h3>
+                <p>Pre-loaded library with YouTube form videos. Filter by muscle group, equipment, or body part.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#128274;</div>
+                <h3>Private by Design</h3>
+                <p>All data stored on your device. No account required. Export anytime as CSV or JSON.</p>
+            </div>
+        </div>
 
-    <h2>Data Storage</h2>
-    <p>All workout data, exercise logs, personal records, and preferences are stored <strong>locally on your device</strong> using Apple's SwiftData framework. Your data never leaves your device unless you explicitly choose to export it.</p>
+        <div class="section" id="support">
+            <h2>Support</h2>
+            <div class="support-card">
+                <h3>Contact Us</h3>
+                <p>Have a question, found a bug, or want to request a feature? Reach out and we'll get back to you.</p>
+                <p style="margin-top: 12px;"><a href="mailto:contact@agastyaunicornllc.com">contact@agastyaunicornllc.com</a></p>
+            </div>
+            <div class="support-card">
+                <h3>FAQ</h3>
+                <p><strong style="color:#fff;">Is GymTrack free?</strong><br>Yes. No ads, no subscriptions, no in-app purchases.</p>
+                <p style="margin-top: 12px;"><strong style="color:#fff;">Where is my data stored?</strong><br>Everything is stored locally on your device using Apple's SwiftData. Nothing is sent to any server.</p>
+                <p style="margin-top: 12px;"><strong style="color:#fff;">Can I export my data?</strong><br>Yes. Go to Settings and export your workouts as CSV or create a full JSON backup.</p>
+                <p style="margin-top: 12px;"><strong style="color:#fff;">Can I transfer data to a new phone?</strong><br>Export a JSON backup from Settings, transfer the file to your new device, and import it in GymTrack.</p>
+            </div>
+        </div>
+    </div>
 
-    <h2>Data We Do Not Collect</h2>
-    <ul>
-        <li>We do not collect personal information (name, email, phone number)</li>
-        <li>We do not track your location</li>
-        <li>We do not use analytics or tracking SDKs</li>
-        <li>We do not serve advertisements</li>
-        <li>We do not sell or share any data with third parties</li>
-    </ul>
-
-    <h2>No Account Required</h2>
-    <p>GymTrack does not require you to create an account or sign in. There is no server-side storage of your data.</p>
-
-    <h2>Local Preferences</h2>
-    <p>The App uses Apple's UserDefaults to store your preferences (such as weight unit, rest timer duration, and workout goals). This data is stored locally on your device and is not transmitted anywhere.</p>
-
-    <h2>Optional Network Requests</h2>
-    <p>The App may make optional requests to <strong>wger.de</strong>, an open-source fitness API, solely to fetch muscle group illustration images. These requests do not include any personal or workout data. No cookies or identifiers are sent. You can use the App fully without an internet connection.</p>
-
-    <h2>Apple Frameworks</h2>
-    <p>The App uses Apple's built-in frameworks including MetricKit (for anonymous crash diagnostics delivered by Apple), WidgetKit (for home screen widgets), and ActivityKit (for Live Activities). These operate under Apple's own privacy policies.</p>
-
-    <h2>Data Export</h2>
-    <p>You may choose to export your workout data as CSV or JSON files using the App's export feature. Exported files are handled through the iOS share sheet and are entirely under your control.</p>
-
-    <h2>Children's Privacy</h2>
-    <p>The App does not knowingly collect any data from children under 13. Since no personal data is collected from any user, the App is safe for all ages.</p>
-
-    <h2>Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated date.</p>
-
-    <h2>Contact</h2>
-    <p>If you have questions about this Privacy Policy, please contact us at <a href="mailto:agastyamahida@gmail.com">agastyamahida@gmail.com</a>.</p>
+    <div class="footer">
+        <p>&copy; 2026 Agastya Unicorn LLC</p>
+        <div>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="mailto:contact@agastyaunicornllc.com">Contact</a>
+        </div>
+    </div>
 </body>
 </html>
